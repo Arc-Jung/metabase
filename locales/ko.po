@@ -1080,7 +1080,7 @@ msgstr "인증된 항목만"
 #: metabase/collections/models/collection.clj:252
 #: metabase_enterprise/api_routes/routes.clj:59
 msgid "Library"
-msgstr "도서관"
+msgstr "라이브러리"
 
 #: enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotUsageLimitsPage/GroupLimitsSettingsSection/TenantLimitsTab/TenantLimitsTab.tsx:134
 #: enterprise/frontend/src/metabase-enterprise/data-studio/library/LibraryPage/LibraryPage.tsx:90
@@ -1575,7 +1575,7 @@ msgstr "데이터베이스 라우팅이 활성화된 경우 테이블 편집을 
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/EditUserStrategyModal/EditUserStrategyModal.tsx:50
 msgid "Disable tenants?"
-msgstr "세입자를 비활성화하시겠습니까?"
+msgstr "테넌트를 비활성화하시겠습니까?"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/EditUserStrategyModal/EditUserStrategyModal.tsx:51
 msgid "Disabling the tenants feature will automatically disable all tenant users. Email addresses must be unique across internal and tenant users, so if you are planning to set up existing tenant users as regular users again, you should first change their email addresses."
@@ -1594,7 +1594,7 @@ msgstr "변경 사항 저장"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/EditUserStrategyModal/EditUserStrategyModal.tsx:106
 msgid "Multi tenant"
-msgstr "다세대 주택"
+msgstr "멀티 테넌트"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/EditUserStrategyModal/EditUserStrategyModal.tsx:107
 msgid "Each tenant operates in an isolated environment with dedicated resources and permissions. Best for SaaS platforms, scalable embedding, or strict data isolation needs."
@@ -1602,7 +1602,7 @@ msgstr "각 테넌트는 전용 리소스와 권한을 가진 격리된 환경�
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/EditUserStrategyModal/EditUserStrategyModal.tsx:111
 msgid "Single tenant"
-msgstr "단독 세입자"
+msgstr "싱글 테넌트"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/EditUserStrategyModal/EditUserStrategyModal.tsx:113
 msgid "All users exist in the same world and are managed via Metabase groups. Ideal for internal company analytics, proof of concept, or simple embedding setups."
@@ -2166,7 +2166,7 @@ msgstr "관리자"
 
 #: frontend/src/metabase/admin/utils/groups.ts:10
 msgid "All tenant users"
-msgstr "모든 임차인 사용자"
+msgstr "모든 테넌트 사용자"
 
 #: frontend/src/metabase/admin/utils/groups.ts:11
 msgid "Data Analysts"
@@ -2605,7 +2605,7 @@ msgstr "빈 카드"
 #: frontend/src/metabase/data-studio/measures/components/MeasureHeader/MeasureHeader.tsx:103
 #: frontend/src/metabase/data-studio/measures/components/NewMeasureHeader/NewMeasureHeader.tsx:30
 msgid "New measure"
-msgstr "새로운 조치"
+msgstr "새 측정"
 
 #: enterprise/frontend/src/metabase-enterprise/data-studio/library/LibraryPage/hooks/useLibrarySearch.ts:81
 #: enterprise/frontend/src/metabase-enterprise/data-studio/library/LibraryPage/hooks/useLibrarySearch.ts:86
@@ -2649,7 +2649,7 @@ msgstr "데이터"
 #: frontend/src/metabase/reference/glossary/GlossaryContainer.tsx:37
 #: frontend/src/metabase/reference/guide/BaseSidebar.tsx:38
 msgid "Glossary"
-msgstr "어휘"
+msgstr "용어집"
 
 #: frontend/src/metabase/data-studio/query-builder/components/DataStudioToolbarButton/DataStudioToolbarButton.tsx:31
 #: frontend/src/metabase/data-studio/query-builder/components/DataStudioToolbarButton/DataStudioToolbarButton.tsx:32
@@ -2821,7 +2821,7 @@ msgstr "변환 코드 생성"
 #: frontend/src/metabase/collections/components/PinnedItemOverview/PinnedItemOverview.tsx:193
 #: frontend/src/metabase/metabot/constants.ts:61
 msgid "Documents"
-msgstr "서류"
+msgstr "문서"
 
 #: frontend/src/metabase/metabot/constants.ts:88
 msgid "Sorry, I ran into an error. Could you please try that again?"
@@ -2855,7 +2855,7 @@ msgstr "사용 가능한 데이터 소스 확인"
 
 #: frontend/src/metabase/metabot/constants.ts:118
 msgid "Searching"
-msgstr "수색"
+msgstr "검색 중"
 
 #: frontend/src/metabase/metabot/constants.ts:121
 msgid "Consulting the docs"
@@ -3080,7 +3080,7 @@ msgstr "공개(외부) 공유"
 #: frontend/src/metabase/admin/settings/components/SettingsNav/SettingsNav.tsx:122
 #: frontend/src/metabase/palette/constants.ts:80
 msgid "License"
-msgstr "특허"
+msgstr "라이선스"
 
 #: enterprise/frontend/src/metabase-enterprise/whitelabel/components/WhiteLabelBrandingSettingsPage.tsx:20
 #: frontend/src/metabase/admin/settings/components/SettingsNav/SettingsNav.tsx:97
@@ -5514,7 +5514,7 @@ msgstr "아무것도 없습니다"
 #: enterprise/frontend/src/metabase-enterprise/whitelabel/lib/loading-message.ts:8
 #: frontend/src/metabase/plugins/oss/core.ts:43
 msgid "Doing science..."
-msgstr "과학을 하다..."
+msgstr "분석 중 입니다..."
 
 #: enterprise/frontend/src/embedding-sdk-ee/metabot/MetabotChatInput.tsx:23
 msgid "Ask AI a question..."
@@ -5522,7 +5522,7 @@ msgstr "AI에게 질문해보세요..."
 
 #: enterprise/frontend/src/embedding-sdk-ee/metabot/MetabotChatInput.tsx:80
 msgid "Stop generation"
-msgstr "세대 정지"
+msgstr "생성 중단"
 
 #: enterprise/frontend/src/embedding-sdk-ee/metabot/MetabotChatInput.tsx:112
 #: enterprise/frontend/src/embedding-sdk-ee/metabot/SidebarHeader.tsx:23
@@ -6028,7 +6028,7 @@ msgstr "아직 대상 데이터베이스가 추가되지 않았습니다."
 #: enterprise/frontend/src/metabase-enterprise/database_routing/index.tsx:26
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantsListing/TenantsListing.tsx:91
 msgid "Slug"
-msgstr "강타"
+msgstr "슬러그"
 
 #: enterprise/frontend/src/metabase-enterprise/database_routing/index.tsx:28
 msgid "Metabase will route queries to this database when the user attribute value matches this slug."
@@ -6084,7 +6084,7 @@ msgstr "이 세그먼트 보기"
 
 #: enterprise/frontend/src/metabase-enterprise/dependencies/utils.ts:194
 msgid "View this measure"
-msgstr "이 조치를 확인하세요"
+msgstr "이 측정값 보기"
 
 #: enterprise/frontend/src/metabase-enterprise/dependencies/utils.ts:206
 msgid "View this snippet"
@@ -6195,7 +6195,7 @@ msgstr "분절"
 #: metabase/lib_metric/display_info.cljc:79
 #: metabase/revisions/models/revision/diff.clj:145
 msgid "Measure"
-msgstr "측정하다"
+msgstr "측정값"
 
 #: enterprise/frontend/src/metabase-enterprise/dependencies/utils.ts:583
 msgid "SQL question"
@@ -6376,7 +6376,7 @@ msgstr "깨진 의존성"
 #: enterprise/frontend/src/metabase-enterprise/dependencies/components/SortOptionsPicker/utils.tsx:16
 #: enterprise/frontend/src/metabase-enterprise/dependencies/utils.ts:785
 msgid "Broken dependents"
-msgstr "깨진 부양 가족"
+msgstr "손상된 의존 항목"
 
 #: enterprise/frontend/src/metabase-enterprise/dependencies/utils.ts:842
 #, javascript-format
@@ -6790,7 +6790,7 @@ msgstr[0] "선택된 {0} 행"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/containers/EditTenantModal/EditTenantModal.tsx:46
 msgid "Tenant update successful"
-msgstr "임차인 정보 업데이트 완료"
+msgstr "테넌트 정보 업데이트 완료"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantsListing/TenantsListing.tsx:152
 #: enterprise/frontend/src/metabase-enterprise/tenants/containers/EditTenantModal/EditTenantModal.tsx:51
@@ -6817,7 +6817,7 @@ msgstr "공유 컬렉션"
 #: enterprise/frontend/src/metabase-enterprise/tenants/index.tsx:90
 #: enterprise/frontend/src/metabase-enterprise/tenants/utils/utils.ts:105
 msgid "Tenant collections"
-msgstr "임차인 수금"
+msgstr "테넌트 컬렉션"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/index.tsx:208
 #, javascript-format
@@ -6836,7 +6836,7 @@ msgstr "테넌트 사용자 생성"
 #: frontend/src/metabase/admin/people/components/PeopleNav.tsx:53
 #: frontend/src/metabase/admin/people/containers/GroupsListingApp.tsx:75
 msgid "Tenant groups"
-msgstr "세입자 단체"
+msgstr "테넌트 그룹"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/index.tsx:230
 msgid "Items cannot be saved directly to the tenant root collection. Please select a sub-collection."
@@ -6894,7 +6894,7 @@ msgstr "변환 실행당 {0}가 청구됩니다."
 #: enterprise/frontend/src/metabase-enterprise/transforms-python/upsells/PythonTransformsUpsellModal/PurchaseAdvancedTransforms.tsx:88
 #: frontend/src/metabase/admin/settings/components/EmbeddingSettings/SharedCombinedEmbeddingSettings/SharedCombinedEmbeddingSettings.tsx:58
 msgid "Upgrade"
-msgstr "치받이"
+msgstr "업그레이드"
 
 #: enterprise/frontend/src/metabase-enterprise/transforms-python/upsells/PythonTransformsUpsellModal/PurchaseAdvancedTransforms.tsx:92
 msgid "By clicking upgrade, you agree to be charged in accordance with our terms of service."
@@ -6927,7 +6927,7 @@ msgstr "만든 곳"
 #: frontend/src/metabase/transforms/pages/NewTransformPage/CreateTransformModal/CreateTransformModal.tsx:176
 #: frontend/src/metabase/transforms/pages/TransformSettingsPage/TransformSettingsSection/UpdateTargetModal/UpdateTargetModal.tsx:150
 msgid "Schema"
-msgstr "개요"
+msgstr "스키마"
 
 #: enterprise/frontend/src/metabase-enterprise/upload_management/UploadManagementTable.tsx:117
 msgid "Error deleting table"
@@ -7450,7 +7450,7 @@ msgstr "클라이언트 ID"
 #: enterprise/frontend/src/metabase-enterprise/auth/components/SettingsOIDCForm/SettingsOIDCForm.tsx:404
 #: frontend/src/metabase/admin/ai/MetabotSlackSetup.tsx:96
 msgid "Client Secret"
-msgstr "고객 비밀"
+msgstr "클라이언트 시크릿"
 
 #: frontend/src/metabase/admin/ai/MetabotSlackSetup.tsx:102
 msgid "Signing Secret"
@@ -7543,7 +7543,7 @@ msgstr "암호화 활성화 방법 알아보기"
 
 #: frontend/src/metabase/admin/app/reducers.ts:28
 msgid "AI"
-msgstr "일체 포함"
+msgstr "AI"
 
 #: frontend/src/metabase/admin/app/reducers.ts:33
 msgid "Table Metadata"
@@ -7620,7 +7620,7 @@ msgstr "그룹"
 
 #: frontend/src/metabase/admin/people/forms/UserForm.tsx:202
 msgid "Select a tenant"
-msgstr "세입자를 선택하세요"
+msgstr "테넌트를 선택하세요"
 
 #: frontend/src/metabase/admin/performance/constants/complex.ts:15
 msgid "Enter a positive number."
@@ -7668,7 +7668,7 @@ msgstr "데이터베이스 캐싱"
 #: frontend/src/metabase/admin/permissions/components/CollectionPermissionsHelp/CollectionPermissionsHelp.tsx:22
 #: frontend/src/metabase/admin/permissions/constants/collections-permissions.ts:8
 msgid "Curate"
-msgstr "보좌 신부"
+msgstr "큐레이트"
 
 #: frontend/src/metabase/admin/permissions/components/CollectionPermissionsHelp/CollectionPermissionsHelp.tsx:29
 #: frontend/src/metabase/admin/permissions/constants/collections-permissions.ts:14
@@ -8601,7 +8601,7 @@ msgstr "허용되는 값"
 #: frontend/src/metabase/common/components/DimensionPill/DimensionPill.tsx:45
 #: frontend/src/metabase/query_builder/components/view/sidebars/SummarizeSidebar/BreakoutColumnList/BreakoutColumnListItem/BreakoutColumnListItem.tsx:145
 msgid "Remove dimension"
-msgstr "치수 제거"
+msgstr "차원 제거"
 
 #: frontend/src/metabase/common/components/DimensionPill/DimensionPill.tsx:102
 #: frontend/src/metabase/metrics-viewer/components/DimensionPillBar/ExpressionDimensionPill.tsx:87
@@ -8829,7 +8829,7 @@ msgstr "이 질문을 대시보드에 추가합니다"
 #: frontend/src/metabase/metrics-viewer/components/MetricControls/BinningButton/BinningButton.tsx:99
 #: frontend/src/metabase/querying/common/components/TemporalUnitPicker/TemporalUnitPicker.tsx:62
 msgid "Don't bin"
-msgstr "휴지통 안 함"
+msgstr "구간화 안 함"
 
 #: frontend/src/metabase/common/components/QueryColumnPicker/ColumnBucketPickerPopover/BinningStrategyPickerPopover.tsx:62
 #: frontend/src/metabase/common/components/QueryColumnPicker/ColumnBucketPickerPopover/TemporalBucketPickerPopover.tsx:63
@@ -8840,7 +8840,7 @@ msgstr "휴지통 안 함"
 #: frontend/src/metabase/metrics/components/TemporalBucketPicker/TemporalBucketPicker.tsx:55
 #: frontend/src/metabase/querying/filters/components/TimeseriesChrome/TimeseriesBucketPicker/TimeseriesBucketPicker.tsx:44
 msgid "Unbinned"
-msgstr "보관 해제됨"
+msgstr "구간 미적용"
 
 #: frontend/src/metabase/common/components/QueryColumnPicker/ColumnBucketPickerPopover/BinningStrategyPickerPopover.tsx:77
 msgid "Binning strategy"
@@ -10726,7 +10726,7 @@ msgstr "이메일 링크"
 #: frontend/src/metabase/list-view/components/ListViz/ListViz.tsx:183
 #: frontend/src/metabase/visualizations/visualizations/Table/Table.tsx:375
 msgid "Image"
-msgstr "영상"
+msgstr "이미지"
 
 #: frontend/src/metabase/admin/tools/components/ModelCacheRefreshJobs/ModelCacheRefreshJobs.tsx:91
 #: frontend/src/metabase/list-view/components/ListViz/ListViz.tsx:187
@@ -10891,7 +10891,7 @@ msgstr "지정되지 않음"
 
 #: frontend/src/metabase/metadata/components/DataSourceInput.tsx:59
 msgid "Ingested"
-msgstr "섭취됨"
+msgstr "수집됨"
 
 #: frontend/src/metabase/metadata/components/DataSourceInput.tsx:62
 msgid "Metabase transform"
@@ -13168,7 +13168,7 @@ msgstr "작업 태그가 업데이트되었습니다"
 
 #: frontend/src/metabase/transforms/pages/JobEmptyPage/JobEmptyPage.tsx:12
 msgid "Pick a job or create a new one"
-msgstr "직업을 선택하거나 새로운 직업을 만드세요"
+msgstr "잡을 선택하거나 새로 만드세요"
 
 #: frontend/src/metabase/transforms/pages/JobEmptyPage/JobEmptyPage.tsx:13
 msgid "Jobs let you run groups of transforms on a schedule."
@@ -13180,11 +13180,11 @@ msgstr "작업을 생성하지 못했습니다"
 
 #: frontend/src/metabase/transforms/pages/NewJobPage/NewJobPage.tsx:61
 msgid "New job created"
-msgstr "새로운 일자리가 만들어졌습니다"
+msgstr "새 잡이 생성되었습니다"
 
 #: frontend/src/metabase/transforms/pages/NewJobPage/NewJobPage.tsx:93
 msgid "New job"
-msgstr "새로운 직장"
+msgstr "새 잡"
 
 #: frontend/src/metabase/transforms/pages/NewTransformPage/CreateTransformModal/CreateTransformModal.tsx:120
 msgid "Save your transform"
@@ -13255,7 +13255,7 @@ msgstr "심벌"
 
 #: frontend/src/metabase/utils/formatting/currency.ts:95
 msgid "Local symbol"
-msgstr "지역 상징"
+msgstr "지역 기호"
 
 #: frontend/src/metabase/embedding/components/EmbedModal/StaticEmbedSetupPane/PreviewModeSelector.tsx:24
 #: frontend/src/metabase/utils/formatting/currency.ts:101
@@ -13496,12 +13496,12 @@ msgstr "세부 사항"
 
 #: frontend/src/metabase/visualizations/visualizations/ObjectDetail.tsx:23
 msgid "object"
-msgstr "물체"
+msgstr "객체"
 
 #: frontend/src/metabase/querying/notebook/components/NotebookStep/utils.ts:99
 #: frontend/src/metabase/visualizations/visualizations/PieChart/DimensionsWidget.tsx:72
 msgid "Breakout"
-msgstr "탈주"
+msgstr "분류 기준"
 
 #: frontend/src/metabase/visualizations/visualizations/PieChart/DimensionsWidget.tsx:74
 msgid "Inner Ring"
@@ -14098,7 +14098,7 @@ msgstr "그룹 할당 속성"
 #: enterprise/frontend/src/metabase-enterprise/auth/components/SettingsJWTForm/SettingsJWTForm.tsx:161
 #: enterprise/frontend/src/metabase-enterprise/auth/components/SettingsSAMLForm/SettingsSAMLForm.tsx:159
 msgid "Tenant assignment attribute"
-msgstr "임차인 할당 속성"
+msgstr "테넌트 할당 속성"
 
 #: enterprise/frontend/src/metabase-enterprise/auth/components/SettingsJWTForm/SettingsJWTForm.tsx:174
 #: enterprise/frontend/src/metabase-enterprise/auth/components/SettingsJWTForm/SettingsJWTForm.tsx:175
@@ -15030,7 +15030,7 @@ msgstr "공유 테넌트 컬렉션을 로드하는 데 실패했습니다."
 
 #: enterprise/frontend/src/metabase-enterprise/remote_sync/components/SharedTenantCollectionsList/SharedTenantCollectionsList.tsx:18
 msgid "No shared tenant collections found"
-msgstr "공유 임차인 컬렉션을 찾을 수 없습니다."
+msgstr "공유 테넌트 컬렉션을 찾을 수 없습니다."
 
 #: enterprise/frontend/src/metabase-enterprise/remote_sync/components/SyncedCollectionsSidebarSection/CollectionSyncStatusBadge.tsx:6
 msgid "Unsynced changes"
@@ -15427,7 +15427,7 @@ msgstr "나중에 변경할 수 없습니다. API 및 SSO를 통해 테넌트를
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantsListing/TenantsListing.tsx:86
 #: enterprise/frontend/src/metabase-enterprise/tenants/containers/NewTenantModal/NewTenantModal.tsx:43
 msgid "New tenant"
-msgstr "새로운 임차인"
+msgstr "새 테넌트"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/CreateTenantsOnboardingStep/CreateTenantsOnboardingStep.tsx:209
 #: frontend/src/metabase/embedding/embedding-hub/components/SetupPermissionsAndTenantsPage/SetupPermissionsAndTenantsPage.tsx:244
@@ -15462,7 +15462,7 @@ msgstr "공유 컬렉션을 만드세요"
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantUsersList/TenantUsersList.tsx:19
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantUsersPersonalCollectionList/TenantUsersPersonalCollectionList.tsx:30
 msgid "Tenant users' personal collections"
-msgstr "임차인 사용자의 개인 소장품"
+msgstr "테넌트 사용자의 개인 컬렉션"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/MainNavSharedCollections/MainNavSharedCollections.tsx:166
 msgid "New shared collection"
@@ -15475,7 +15475,7 @@ msgstr "소문자, 숫자, 하이픈(-), 밑줄(_)만 사용할 수 있습니다
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantForm/TenantForm.tsx:66
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantForm/TenantForm.tsx:67
 msgid "Give this tenant a name"
-msgstr "이 세입자에게 이름을 지어주세요"
+msgstr "이 테넌트의 이름을 지정하세요"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantForm/TenantForm.tsx:68
 msgid "This will be visible to users assigned to this tenant."
@@ -15484,7 +15484,7 @@ msgstr "이는 해당 테넌트에 할당된 사용자에게 표시됩니다."
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantForm/TenantForm.tsx:85
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantForm/TenantForm.tsx:86
 msgid "Slug for this tenant"
-msgstr "이 세입자를 위한 달팽이"
+msgstr "이 테넌트의 슬러그"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantForm/TenantForm.tsx:87
 msgid "This can’t be changed later, so choose wisely."
@@ -15500,11 +15500,11 @@ msgstr "이 테넌트의 모든 사용자에게 적용될 속성입니다."
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantDisplayName/TenantDisplayName.tsx:18
 msgid "Unknown tenant"
-msgstr "신원 미상 세입자"
+msgstr "알 수 없는 테넌트"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantGroupHintIcon.tsx:6
 msgid "This is a tenant group"
-msgstr "이것은 세입자 그룹입니다."
+msgstr "이것은 테넌트 그룹입니다."
 
 #: enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotUsageLimitsPage/GroupLimitsSettingsSection/TenantLimitsTab/TenantLimitsTab.tsx:144
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantFormWidget/TenantFormWidget.tsx:35
@@ -15512,7 +15512,7 @@ msgstr "이것은 세입자 그룹입니다."
 #: frontend/src/metabase/admin/people/components/PeopleList.tsx:186
 #: frontend/src/metabase/admin/people/components/PeopleList.tsx:192
 msgid "Tenant"
-msgstr "거주자"
+msgstr "테넌트"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantsSummaryOnboardingStep/TenantSummaryCard.tsx:57
 #: frontend/src/metabase/admin/permissions/components/DataPermissionsHelp/DataPermissionsHelp.tsx:40
@@ -15521,7 +15521,7 @@ msgstr "데이터 권한"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantsListing/TenantsListing.tsx:77
 msgid "Find a tenant"
-msgstr "세입자를 찾으세요"
+msgstr "테넌트 찾기"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantsListing/TenantsListing.tsx:91
 msgid "Users"
@@ -15529,11 +15529,11 @@ msgstr "사용자"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantsListing/TenantsListing.tsx:123
 msgid "No matching tenants found."
-msgstr "일치하는 임차인을 찾을 수 없습니다."
+msgstr "일치하는 테넌트를 찾을 수 없습니다."
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantsListing/TenantsListing.tsx:129
 msgid "Add your first tenant to get started."
-msgstr "첫 번째 임차인을 추가하여 시작하세요."
+msgstr "첫 번째 테넌트를 추가하여 시작하세요."
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantsListing/TenantsListing.tsx:160
 msgid "Deactivate tenant"
@@ -15545,11 +15545,11 @@ msgstr "테넌트 재활성화"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/containers/NewTenantModal/NewTenantModal.tsx:36
 msgid "Tenant creation successful"
-msgstr "임차인 생성 성공"
+msgstr "테넌트 생성 성공"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/containers/NewTenantModal/NewTenantModal.tsx:43
 msgid "Set up your first tenant"
-msgstr "첫 번째 임차인을 설정하세요"
+msgstr "첫 번째 테넌트를 설정하세요"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/containers/NewTenantModal/NewTenantModal.tsx:49
 msgid "Create tenant"
@@ -15557,7 +15557,7 @@ msgstr "테넌트 생성"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantsListingEmptyState.tsx:33
 msgid "Create your first tenant"
-msgstr "첫 번째 임차인을 생성하세요"
+msgstr "첫 번째 테넌트를 생성하세요"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/containers/TenantActivationModal.tsx:35
 #: frontend/src/metabase/admin/people/containers/UserActivationModal.tsx:44
@@ -15577,7 +15577,7 @@ msgstr "비활성화"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/containers/TenantActivationModal.tsx:41
 msgid "Tenant deactivated"
-msgstr "임차인 계정 비활성화됨"
+msgstr "테넌트 비활성화됨"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/containers/TenantActivationModal.tsx:51
 #: frontend/src/metabase/admin/people/containers/UserActivationModal.tsx:59
@@ -15596,7 +15596,7 @@ msgstr "재활성화"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/containers/TenantActivationModal.tsx:57
 msgid "Tenant reactivated"
-msgstr "임차인 계정이 다시 활성화되었습니다"
+msgstr "테넌트가 다시 활성화되었습니다"
 
 #: enterprise/frontend/src/metabase-enterprise/tenants/components/TenantsSummaryOnboardingStep/TenantsSummaryOnboardingStep.tsx:124
 #: enterprise/frontend/src/metabase-enterprise/tenants/containers/TenantsListingApp.tsx:64
@@ -15606,7 +15606,7 @@ msgstr "임차인 계정이 다시 활성화되었습니다"
 #: metabase/permissions_rest/api.clj:234
 #: metabase_enterprise/api_routes/routes.clj:70
 msgid "Tenants"
-msgstr "세입자"
+msgstr "테넌트"
 
 #: enterprise/frontend/src/metabase-enterprise/transforms-python/components/PythonTransformEditor/PythonDataPicker/AliasInput/AliasInput.tsx:49
 msgid "Enter alias"
@@ -16621,7 +16621,7 @@ msgstr "내부 그룹"
 #: frontend/src/metabase/admin/people/components/PeopleNav.tsx:59
 #: frontend/src/metabase/admin/people/containers/PeopleListingApp/PeopleListingApp.tsx:99
 msgid "Tenant users"
-msgstr "임차인 사용자"
+msgstr "테넌트 사용자"
 
 #: frontend/src/metabase/admin/people/containers/NewUserModal.tsx:49
 msgid "Create user"
@@ -17115,7 +17115,7 @@ msgstr "테이블"
 #: frontend/src/metabase/admin/permissions/selectors/confirmations.tsx:243
 #: frontend/src/metabase/querying/components/DataReference/DatabasePane.tsx:110
 msgid "schema"
-msgstr "개요"
+msgstr "스키마"
 
 #: frontend/src/metabase/admin/permissions/selectors/confirmations.tsx:114
 msgid "schemas"
@@ -17535,7 +17535,7 @@ msgstr "이것은 {0} 환경 변수에 의해 설정되었습니다."
 
 #: frontend/src/metabase/admin/tools/components/JobInfoApp.tsx:49
 msgid "Class"
-msgstr "수업"
+msgstr "클래스"
 
 #: frontend/src/metabase/admin/tools/components/JobInfoApp.tsx:86
 msgid "Scheduler Info"
@@ -17547,11 +17547,11 @@ msgstr "우선 사항"
 
 #: frontend/src/metabase/admin/tools/components/JobTriggersModal.tsx:21
 msgid "Last Fired"
-msgstr "마지막 발사"
+msgstr "마지막 실행"
 
 #: frontend/src/metabase/admin/tools/components/JobTriggersModal.tsx:22
 msgid "Next Fire Time"
-msgstr "다음 발사 시간"
+msgstr "다음 실행 시간"
 
 #: frontend/src/metabase/admin/tools/components/JobTriggersModal.tsx:23
 msgid "Start Time"
@@ -17563,15 +17563,15 @@ msgstr "종료 시간"
 
 #: frontend/src/metabase/admin/tools/components/JobTriggersModal.tsx:25
 msgid "Final Fire Time"
-msgstr "최종 발사 시간"
+msgstr "최종 실행 시간"
 
 #: frontend/src/metabase/admin/tools/components/JobTriggersModal.tsx:26
 msgid "May Fire Again?"
-msgstr "다시 발사할 수 있습니까?"
+msgstr "다시 실행되나요?"
 
 #: frontend/src/metabase/admin/tools/components/JobTriggersModal.tsx:27
 msgid "Misfire Instruction"
-msgstr "불발 지시"
+msgstr "미스파이어 처리 방식"
 
 #: frontend/src/metabase/admin/tools/components/JobTriggersModal.tsx:70
 #, javascript-format
@@ -17629,7 +17629,7 @@ msgstr "작업 세부정보"
 #: frontend/src/metabase/admin/tools/components/TaskListPage/TasksTable.tsx:58
 #: frontend/src/metabase/admin/tools/components/TaskRunDetailsPage/TaskRunDetailsPage.tsx:140
 msgid "Task"
-msgstr "일"
+msgstr "작업"
 
 #: frontend/src/metabase/admin/tools/components/TaskDetailsPage/TaskDetailsPage.tsx:88
 msgid "Task run"
@@ -17778,7 +17778,7 @@ msgstr "실행 유형"
 #: frontend/src/metabase/admin/tools/components/TaskRunDetailsPage/TaskRunDetailsPage.tsx:81
 #: frontend/src/metabase/admin/tools/components/TaskRunsPage/TaskRunsTable.tsx:43
 msgid "Entity"
-msgstr "실재"
+msgstr "엔티티"
 
 #: frontend/src/metabase/admin/tools/components/TaskRunDetailsPage/TaskRunDetailsPage.tsx:126
 msgid "Task count"
@@ -18129,7 +18129,7 @@ msgstr "데이터베이스를 찾을 수 없습니다"
 
 #: frontend/src/metabase/common/components/EntityItem/EntityItem.tsx:157
 msgid "Unpin"
-msgstr "운하마"
+msgstr "고정 해제"
 
 #: frontend/src/metabase/common/components/EntityItem/EntityItem.tsx:157
 msgid "Pin this"
@@ -18656,7 +18656,7 @@ msgstr "레이블"
 
 #: frontend/src/metabase/dashboard/components/ActionViz/ActionViz.tsx:62
 msgid "Variant"
-msgstr "변종"
+msgstr "유형"
 
 #: frontend/src/metabase/dashboard/components/ActionViz/ActionViz.tsx:68
 msgid "Primary"
@@ -18672,7 +18672,7 @@ msgstr "위험"
 
 #: frontend/src/metabase/dashboard/components/ActionViz/ActionViz.tsx:72
 msgid "Borderless"
-msgstr "무제한"
+msgstr "테두리 없음"
 
 #: frontend/src/metabase/dashboard/components/ClickBehaviorSidebar/ClickBehaviorSidebarHeader/ClickBehaviorSidebarHeader.tsx:14
 #, javascript-format
@@ -21348,7 +21348,7 @@ msgstr "옵션 없음"
 
 #: frontend/src/metabase/querying/components/CodeMirrorEditor/completers.tsx:380
 msgid "keyword"
-msgstr "예어"
+msgstr "키워드"
 
 #: frontend/src/metabase/querying/components/CodeMirrorEditor/util.tsx:50
 #, javascript-format
@@ -21716,7 +21716,7 @@ msgstr "(으)로"
 #: enterprise/frontend/src/metabase-enterprise/whitelabel/components/FontWidget/utils.ts:35
 #: frontend/src/metabase/rich_text_editing/tiptap/components/EditorBubbleMenu/EditorBubbleMenu.tsx:160
 msgid "Bold"
-msgstr "용감한"
+msgstr "굵게"
 
 #: frontend/src/metabase/rich_text_editing/tiptap/components/EditorBubbleMenu/EditorBubbleMenu.tsx:168
 msgid "Italic"
@@ -22117,7 +22117,7 @@ msgstr "마크다운을 통해 링크와 서식을 추가할 수 있습니다."
 
 #: frontend/src/metabase/timelines/common/components/EventForm/EventForm.tsx:174
 msgid "Icon"
-msgstr "상"
+msgstr "아이콘"
 
 #: frontend/src/metabase/timelines/common/components/EventForm/EventForm.tsx:188
 msgid "Timeline"
@@ -22201,7 +22201,7 @@ msgstr "이 작업에는 변환이 없습니다."
 
 #: frontend/src/metabase/transforms/components/JobEditor/TransformsSection/TransformsSection.tsx:84
 msgid "Job transforms"
-msgstr "직업이 변한다"
+msgstr "잡 변환"
 
 #: frontend/src/metabase/transforms/components/JobListMoreMenu/JobListMoreMenu.tsx:27
 msgid "Failed to re-enable all jobs"
@@ -22828,7 +22828,7 @@ msgstr "아랫수염"
 
 #: frontend/src/metabase/visualizations/echarts/boxplot/events.ts:556
 msgid "outlier"
-msgstr "국외자"
+msgstr "이상값"
 
 #: frontend/src/metabase/query_builder/components/DatasetEditor/DatasetFieldMetadataSidebar/DatasetFieldMetadataSidebar.jsx:88
 #: frontend/src/metabase/rich_text_editing/tiptap/components/EditorBubbleMenu/LinkEditor.tsx:82
@@ -22890,7 +22890,7 @@ msgstr "퍼센트"
 
 #: frontend/src/metabase/visualizations/lib/settings/column.ts:267
 msgid "Scientific"
-msgstr "과학적"
+msgstr "지수"
 
 #: frontend/src/metabase/admin/settings/components/widgets/FormattingWidget.tsx:184
 #: frontend/src/metabase/visualizations/lib/settings/column.ts:287
@@ -23023,7 +23023,7 @@ msgstr "쌓기 - 100%"
 
 #: frontend/src/metabase/visualizations/lib/settings/graph.ts:379
 msgid "Stack series"
-msgstr "시계열 스택"
+msgstr "계열 누적"
 
 #: frontend/src/metabase/visualizations/lib/settings/graph.ts:423
 msgid "Additional tooltip columns"
@@ -23116,7 +23116,7 @@ msgstr "축"
 #: frontend/src/metabase/visualizations/visualizations/RowChart/utils/settings-definitions.ts:47
 #: frontend/src/metabase/visualizations/visualizations/RowChart/utils/settings-definitions.ts:59
 msgid "Scale"
-msgstr "규모"
+msgstr "스케일"
 
 #: frontend/src/metabase/visualizations/lib/settings/graph.ts:742
 #: frontend/src/metabase/visualizations/lib/settings/graph.ts:785
@@ -23356,7 +23356,7 @@ msgstr "어떤 열을 사용 하시겠습니까?"
 #: frontend/src/metabase/visualizations/visualizations/PieChart/chart-definition.ts:102
 #: metabase/lib_metric/display_info.cljc:90
 msgid "Dimension"
-msgstr "치수"
+msgstr "차원"
 
 #: frontend/src/metabase/visualizations/visualizations/PieChart/chart-definition.ts:191
 msgid "Show legend"
@@ -23372,7 +23372,7 @@ msgstr "백분율 표시"
 
 #: frontend/src/metabase/visualizations/visualizations/PieChart/chart-definition.ts:238
 msgid "In legend"
-msgstr "전설 속"
+msgstr "범례에"
 
 #: frontend/src/metabase/visualizations/visualizations/PieChart/chart-definition.ts:244
 msgid "On the chart"
@@ -23482,7 +23482,7 @@ msgstr "Target"
 
 #: frontend/src/metabase/visualizations/visualizations/SankeyChart/chart-definition.ts:76
 msgid "Justify"
-msgstr "정당화"
+msgstr "양쪽 맞춤"
 
 #: frontend/src/metabase/visualizations/visualizations/SankeyChart/chart-definition.ts:85
 msgid "Show edge labels"
@@ -23552,7 +23552,7 @@ msgstr "컴팩트 번호"
 
 #: frontend/src/metabase/visualizations/visualizations/SmartScalar/SmartScalar.tsx:233
 msgid "Trend"
-msgstr "경향"
+msgstr "추세"
 
 #: frontend/src/metabase/visualizations/visualizations/SmartScalar/SmartScalar.tsx:258
 msgid "Group only by a time field to see how this has changed over time"
@@ -24262,7 +24262,7 @@ msgstr "푸시할 변경 사항이 없습니다"
 
 #: enterprise/frontend/src/metabase-enterprise/remote_sync/components/GitSyncControls/GitSyncControls.tsx:102
 msgid "Sorry, we were unable to switch branches."
-msgstr "죄송합니다. 지점을 변경할 수 없습니다."
+msgstr "죄송합니다. 브랜치를 전환할 수 없습니다."
 
 #: enterprise/frontend/src/metabase-enterprise/remote_sync/components/GitSyncControls/GitSyncControls.tsx:136
 msgid "Failed to pull from remote"
@@ -24297,7 +24297,7 @@ msgstr "환경 변수로 설정된 브랜치"
 
 #: enterprise/frontend/src/metabase-enterprise/remote_sync/components/GitSyncControls/GitSyncOptionsDropdown.tsx:105
 msgid "Switch branch"
-msgstr "스위치 분기"
+msgstr "브랜치 전환"
 
 #: enterprise/frontend/src/metabase-enterprise/remote_sync/components/PushChangesModal/PushChangesModal.tsx:79
 msgid "Push to Git"
@@ -24342,7 +24342,7 @@ msgstr "설정을 저장할 수 없습니다"
 
 #: enterprise/frontend/src/metabase-enterprise/remote_sync/components/RemoteSyncAdminSettings/RemoteSyncSettingsForm.tsx:293
 msgid "Switch branches?"
-msgstr "지점을 바꾸시겠습니까?"
+msgstr "브랜치를 전환하시겠습니까?"
 
 #: enterprise/frontend/src/metabase-enterprise/remote_sync/components/RemoteSyncAdminSettings/RemoteSyncSettingsForm.tsx:294
 msgid "The synced collection will update to match the new branch. Questions that exist in the current branch but not the new one will be removed from any dashboards or content that reference them permanently, even if you switch back."
@@ -24669,7 +24669,7 @@ msgstr "Metabase 팀 구성원이 귀하의 인스턴스에 액세스하도록 �
 
 #: enterprise/frontend/src/metabase-enterprise/support/components/SupportSettingsSection/GrantAccessModal.tsx:73
 msgid "The Success Engineer will have full admin access until the grant expires or is revoked."
-msgstr "Success Engineer는 보조금이 만료되거나 취소될 때까지 전체 관리 권한을 갖습니다."
+msgstr "Success Engineer는 권한 부여가 만료되거나 취소될 때까지 전체 관리자 권한을 갖습니다."
 
 #: enterprise/frontend/src/metabase-enterprise/support/components/SupportSettingsSection/GrantAccessModal.tsx:82
 msgid "Access duration"
@@ -26110,7 +26110,7 @@ msgstr "Metabase 저장소 계정에서 이 인스턴스에 대한 기술 설정
 
 #: frontend/src/metabase/admin/settings/components/SettingsPages/EmailSettingsPage.tsx:39
 msgid "From Name"
-msgstr "이름에서"
+msgstr "보내는 사람 이름"
 
 #: frontend/src/metabase/admin/settings/components/SettingsPages/EmailSettingsPage.tsx:47
 msgid "Add Recipients as CC or BCC"
@@ -26249,7 +26249,7 @@ msgstr "{0} UI, 시스템 이메일, 구독 및 알림에서 모든 사용자에
 
 #: frontend/src/metabase/admin/settings/components/SettingsPages/LocalizationSettingsPage.tsx:43
 msgid "Report timezone"
-msgstr "시간대 보고"
+msgstr "보고서 시간대"
 
 #: frontend/src/metabase/admin/settings/components/SettingsPages/LocalizationSettingsPage.tsx:46
 #: metabase/driver/settings.clj:25
@@ -26555,11 +26555,11 @@ msgstr "대기 중"
 
 #: frontend/src/metabase/admin/tools/components/ModelCacheRefreshJobs/ModelCacheRefreshJobs.tsx:57
 msgid "Refreshing"
-msgstr "상쾌함"
+msgstr "새로고침 중"
 
 #: frontend/src/metabase/admin/tools/components/ModelCacheRefreshJobs/ModelCacheRefreshJobs.tsx:60
 msgid "Completed"
-msgstr "완전한"
+msgstr "완료됨"
 
 #: frontend/src/metabase/admin/tools/components/ModelCacheRefreshJobs/ModelCacheRefreshJobs.tsx:79
 msgid "in"
@@ -27541,7 +27541,7 @@ msgstr "소스 테이블"
 #: frontend/src/metabase/data-studio/data-model/components/TableSection/components/TableMetadata.tsx:56
 #: frontend/src/metabase/metrics/pages/MetricAboutPage/MetricAbout/DescriptionSection/DescriptionSection.tsx:155
 msgid "Dependents"
-msgstr "부양가족"
+msgstr "종속 항목"
 
 #: frontend/src/metabase/metrics/pages/MetricAboutPage/MetricAbout/DescriptionSection/DescriptionSection.tsx:180
 msgid "Question description updated"
@@ -27654,7 +27654,7 @@ msgstr "내부 컬렉션"
 
 #: frontend/src/metabase/nav/containers/MainNavbar/MainNavbarContainer/MainNavbarView.tsx:191
 msgid "Home"
-msgstr "집"
+msgstr "홈"
 
 #: frontend/src/metabase/nav/containers/MainNavbar/MainNavbarContainer/MainNavbarView.tsx:300
 msgid "Other users' personal collections"
@@ -28178,7 +28178,7 @@ msgstr "맞춤 열"
 
 #: frontend/src/metabase/querying/notebook/components/NotebookStep/utils.ts:89
 msgid "Aggregate"
-msgstr "골재"
+msgstr "집계"
 
 #: frontend/src/metabase/querying/notebook/components/NotebookStep/utils.ts:120
 msgid "Row limit"
@@ -28470,7 +28470,7 @@ msgstr "변환이 이동되었습니다"
 #: frontend/src/metabase/transforms/pages/RunListPage/RunSidebar/InfoSection/InfoSection.tsx:45
 #: frontend/src/metabase/transforms/pages/RunListPage/RunTable/utils.tsx:147
 msgid "Trigger"
-msgstr "방아쇠"
+msgstr "트리거"
 
 #: frontend/src/metabase/transforms/pages/RunListPage/RunFilterBar/TransformFilterWidget/TransformFilterWidget.tsx:143
 msgid "No transforms found."
@@ -29338,7 +29338,7 @@ msgstr "필드 세부 정보"
 #: enterprise/frontend/src/metabase-enterprise/data-studio/library/tables/pages/TableMeasuresPage/TableMeasures.tsx:31
 #: frontend/src/metabase/data-studio/data-model/components/TableSection/components/MeasureList/MeasureList.tsx:67
 msgid "No measures yet"
-msgstr "아직 조치가 없습니다."
+msgstr "아직 측정값이 없습니다."
 
 #: enterprise/frontend/src/metabase-enterprise/data-studio/library/tables/pages/TableMeasuresPage/TableMeasures.tsx:32
 msgid "Create a measure to define aggregations for this table."
@@ -30345,7 +30345,7 @@ msgstr "열 선택이 유효하지 않습니다."
 
 #: frontend/src/metabase/visualizer/components/VisualizationCanvas/wells/VerticalWell/PieVerticalWell.tsx:99
 msgid "Dimensions"
-msgstr "치수"
+msgstr "차원"
 
 #: enterprise/frontend/src/metabase-enterprise/ai-controls/pages/MetabotFeatureAccessPage/components/AiFeatureAccessTable/AiFeaturesCell.tsx:20
 #, javascript-format
@@ -33758,7 +33758,7 @@ msgstr "오류: {0} 속성 `:abstract?`를 {1}에서 {2}(으)로 변경하는 �
 
 #: metabase/driver/impl.clj:153
 msgid "Abstract drivers cannot derive from concrete parent drivers."
-msgstr "추상 동인은 구체적인 상위 동인에서 파생될 수 없습니다."
+msgstr "추상 드라이버는 구체적인 상위 드라이버에서 파생될 수 없습니다."
 
 #: metabase/driver/impl.clj:97
 msgid "Load driver {0}"
@@ -34677,7 +34677,7 @@ msgstr "집계 함수에 {0} 을 포함하는 것은 지원되지 않습니다."
 
 #: metabase/lib/extraction.cljc:57
 msgid "Path"
-msgstr "길"
+msgstr "경로"
 
 #: metabase/lib/extraction.cljc:45
 msgid "Subdomain"
@@ -36459,7 +36459,7 @@ msgstr "''Admin ''그룹에 대한 권한을 생성하거나 취소 할 수 없�
 
 #: metabase/permissions/models/permissions.clj:509
 msgid "Tenant groups cannot receive access to non-tenant collections."
-msgstr "임차인 단체는 임차인이 아닌 사람들의 컬렉션에 접근할 수 없습니다."
+msgstr "테넌트 그룹은 테넌트가 아닌 컬렉션에 대한 접근 권한을 받을 수 없습니다."
 
 #: metabase/permissions/models/permissions.clj:449
 msgid "Cannot grant application permission to a tenant group."
@@ -37962,7 +37962,7 @@ msgstr "의존하는 트랜스폼 중 하나 이상이 실패하여 실행에 �
 
 #: metabase/transforms/models/transform_job.clj:168
 msgid "Hourly job"
-msgstr "시간당 일자리"
+msgstr "시간당 작업"
 
 #: metabase/transforms/models/transform_job.clj:169
 msgid "Executes transforms tagged with ''hourly'' every hour"
@@ -37974,7 +37974,7 @@ msgstr "''주간'' 태그가 지정된 변환을 일주일에 한 번씩 실행�
 
 #: metabase/transforms/models/transform_job.clj:172
 msgid "Daily job"
-msgstr "일상 업무"
+msgstr "일일 작업"
 
 #: metabase/transforms/models/transform_job.clj:181
 msgid "Executes transforms tagged with ''monthly'' once per month"
@@ -38767,7 +38767,7 @@ msgstr "주"
 
 #: metabase/xrays/automagic_dashboards/names.clj:114
 msgid "quarter"
-msgstr "4분의 1"
+msgstr "분기"
 
 #: metabase/xrays/automagic_dashboards/names.clj:115
 msgid "year"
@@ -39760,15 +39760,15 @@ msgstr "컬렉션 정리 배너가 삭제되었나요?"
 
 #: metabase_enterprise/support_access_grants/core.clj:82
 msgid "Grant not found"
-msgstr "보조금을 찾을 수 없습니다"
+msgstr "권한 부여를 찾을 수 없습니다"
 
 #: metabase_enterprise/support_access_grants/core.clj:85
 msgid "Grant is already revoked"
-msgstr "보조금은 이미 취소되었습니다"
+msgstr "권한 부여가 이미 취소되었습니다"
 
 #: metabase_enterprise/support_access_grants/core.clj:35
 msgid "Cannot create grant: an active grant already exists"
-msgstr "보조금을 생성할 수 없습니다. 활성 보조금이 이미 존재합니다."
+msgstr "권한 부여를 생성할 수 없습니다. 활성 권한 부여가 이미 존재합니다."
 
 #: metabase_enterprise/support_access_grants/settings.clj:7
 msgid "Email to grant temporary access to for support"
@@ -39788,7 +39788,7 @@ msgstr "잘못된 슬러그"
 
 #: metabase_enterprise/tenants/models.clj:113
 msgid "Tenant collection: {0}"
-msgstr "세입자 수금: {0}"
+msgstr "테넌트 컬렉션: {0}"
 
 #: metabase_enterprise/tenants/models.clj:72
 msgid "attribute keys must be a keyword or string"
@@ -39871,7 +39871,7 @@ msgstr "기본 행 개수"
 
 #: metabase_enterprise/transforms_inspector/lens/join_analysis.clj:183
 msgid "Analyze join quality and match rates"
-msgstr "가입 품질 및 매칭률을 분석합니다."
+msgstr "조인 품질 및 매칭률을 분석합니다."
 
 #: metabase_enterprise/transforms_inspector/lens/join_analysis.clj:197
 msgid "Join ''{0}'' has >20% unmatched rows"
@@ -39883,19 +39883,19 @@ msgstr "{0}에서 일치하지 않는 행"
 
 #: metabase_enterprise/transforms_inspector/lens/join_analysis.clj:182
 msgid "Join Analysis"
-msgstr "결합 분석"
+msgstr "조인 분석"
 
 #: metabase_enterprise/transforms_inspector/lens/join_analysis.clj:126
 msgid "Join {0}: {1}"
-msgstr "{0}: {1}에 참여하세요"
+msgstr "조인 {0}: {1}"
 
 #: metabase_enterprise/transforms_inspector/lens/join_analysis.clj:221
 msgid "Joins"
-msgstr "참여하세요"
+msgstr "조인"
 
 #: metabase_enterprise/transforms_inspector/lens/join_analysis.clj:223
 msgid "Join Statistics"
-msgstr "참여 통계"
+msgstr "조인 통계"
 
 #: metabase_enterprise/transforms_inspector/lens/unmatched_rows.clj:248
 msgid "Sample rows that failed to join"
