@@ -8829,7 +8829,7 @@ msgstr "이 질문을 대시보드에 추가합니다"
 #: frontend/src/metabase/metrics-viewer/components/MetricControls/BinningButton/BinningButton.tsx:99
 #: frontend/src/metabase/querying/common/components/TemporalUnitPicker/TemporalUnitPicker.tsx:62
 msgid "Don't bin"
-msgstr "구간화 안 함"
+msgstr "구간 미적용"
 
 #: frontend/src/metabase/common/components/QueryColumnPicker/ColumnBucketPickerPopover/BinningStrategyPickerPopover.tsx:62
 #: frontend/src/metabase/common/components/QueryColumnPicker/ColumnBucketPickerPopover/TemporalBucketPickerPopover.tsx:63
@@ -13255,7 +13255,7 @@ msgstr "심벌"
 
 #: frontend/src/metabase/utils/formatting/currency.ts:95
 msgid "Local symbol"
-msgstr "지역 기호"
+msgstr "로컬 심볼"
 
 #: frontend/src/metabase/embedding/components/EmbedModal/StaticEmbedSetupPane/PreviewModeSelector.tsx:24
 #: frontend/src/metabase/utils/formatting/currency.ts:101
@@ -17571,7 +17571,7 @@ msgstr "다시 실행되나요?"
 
 #: frontend/src/metabase/admin/tools/components/JobTriggersModal.tsx:27
 msgid "Misfire Instruction"
-msgstr "미스파이어 처리 방식"
+msgstr "누락 시 처리 지침"
 
 #: frontend/src/metabase/admin/tools/components/JobTriggersModal.tsx:70
 #, javascript-format
@@ -33758,7 +33758,7 @@ msgstr "오류: {0} 속성 `:abstract?`를 {1}에서 {2}(으)로 변경하는 �
 
 #: metabase/driver/impl.clj:153
 msgid "Abstract drivers cannot derive from concrete parent drivers."
-msgstr "추상 드라이버는 구체적인 상위 드라이버에서 파생될 수 없습니다."
+msgstr "추상(abstract) 드라이버는 구체(concrete) 드라이버를 상위로 상속(derive)할 수 없습니다."
 
 #: metabase/driver/impl.clj:97
 msgid "Load driver {0}"
@@ -37962,7 +37962,7 @@ msgstr "의존하는 트랜스폼 중 하나 이상이 실패하여 실행에 �
 
 #: metabase/transforms/models/transform_job.clj:168
 msgid "Hourly job"
-msgstr "시간당 작업"
+msgstr "매시간 작업"
 
 #: metabase/transforms/models/transform_job.clj:169
 msgid "Executes transforms tagged with ''hourly'' every hour"
@@ -39768,7 +39768,7 @@ msgstr "권한 부여가 이미 취소되었습니다"
 
 #: metabase_enterprise/support_access_grants/core.clj:35
 msgid "Cannot create grant: an active grant already exists"
-msgstr "권한 부여를 생성할 수 없습니다. 활성 권한 부여가 이미 존재합니다."
+msgstr "권한 부여를 생성할 수 없습니다. 활성된 권한 부여가 이미 존재합니다."
 
 #: metabase_enterprise/support_access_grants/settings.clj:7
 msgid "Email to grant temporary access to for support"
